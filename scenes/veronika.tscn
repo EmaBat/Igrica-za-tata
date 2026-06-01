@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://udervymueokp"]
+
+[ext_resource type="Texture2D" uid="uid://cpqccjibkuvlg" path="res://assets/sprites/veronika.png" id="1_i1imk"]
+[ext_resource type="Script" uid="uid://xpuletmp7nqx" path="res://scenes/veronika.gd" id="1_moc0i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_una4e"]
+size = Vector2(17, 9)
+
+[node name="Veronika" type="Area2D"]
+collision_layer = 11
+collision_mask = 11
+script = ExtResource("1_moc0i")
+item_name = "Veronika"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_i1imk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_una4e")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

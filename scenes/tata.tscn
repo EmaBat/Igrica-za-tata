@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://5af8iu668n4b"]
+
+[ext_resource type="Script" uid="uid://bc45gt15kwa8i" path="res://scenes/tata.gd" id="1_nw8pt"]
+[ext_resource type="Texture2D" uid="uid://dt8ofep81dju1" path="res://assets/sprites/tataodrasel-b0d0.png" id="2_c6rgf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvpfn"]
+size = Vector2(6, 29)
+
+[node name="tata" type="CharacterBody2D" unique_id=1711789913]
+script = ExtResource("1_nw8pt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2001113909]
+position = Vector2(6, 50)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_c6rgf")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1212807300]
+position = Vector2(8, 55)
+polygon = PackedVector2Array(0, -19, -2, -19, -5, -17, -6, -16, -6, -14, -2, -10, -2, -9, -6, -9, -6, -6, -7, -6, -7, -1, -7, 3, -6, 4, -4, 4, -4, 10, 3, 10, 3, -1, 4, -1, 4, 3, 7, 3, 7, -9, 2, -9, 2, -10, 4, -13, 5, -13, 5, -17)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=530435875]
+position = Vector2(21, 51)
+zoom = Vector2(4, 4)
+limit_bottom = 120
+limit_smoothed = true
+position_smoothing_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=881689040]
+position = Vector2(8, 51.5)
+shape = SubResource("RectangleShape2D_kvpfn")
